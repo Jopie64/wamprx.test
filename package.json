@@ -1,6 +1,6 @@
 {
   "name": "wamprx.test",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Testing the wamprx.js lib",
   "type": "module",
   "scripts": {
@@ -14,15 +14,15 @@
     "ramda": "^0.32.0",
     "rxjs": "^7.8.2",
     "rxjs-utilities": "^2.2.2",
-    "wamprx": "^2.2.2",
-    "ws": "^8.22.0"
+    "wamprx": "^2.3.1",
+    "ws": "^8.23.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
     "@types/ramda": "^0.32.0",
     "@types/ws": "^8.18.2",
     "tsx": "^4.23.15",
-    "typescript": "^7.0.2",
-    "vitest": "^5.0.3"
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
   }
 }
